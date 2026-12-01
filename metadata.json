@@ -1,0 +1,6 @@
+{
+  "name": "True Theater EQ",
+  "description": "True Theater EQ Developed by Raj Parwar. Professional 13.1 Channel Cinema Audio Equalizer and Sound Processor with Zero-Lag Background Media Engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
